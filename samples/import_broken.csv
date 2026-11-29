@@ -1,0 +1,9 @@
+date,type,category,amount,memo,tags
+2026-11-03,expense,food,6500,편의점 도시락,meal
+2026/11/05,expense,food,9000,날짜 형식 오류,
+2026-11-06,expense,transport,-1500,음수 금액,
+2026-11-07,spend,food,8000,잘못된 타입,
+2026-11-09,expense,game,20000,등록 안 된 카테고리,
+2026-11-11,expense,food,,금액 누락,
+2026-11-12,expense,food,4500,커피,cafe,extra
+2026-11-13,expense,transport,1500,버스,

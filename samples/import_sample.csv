@@ -1,0 +1,16 @@
+date,type,category,amount,memo,tags
+2026-10-01,income,allowance,300000,10월 용돈,
+2026-10-03,expense,food,8500,학식,meal
+2026-10-07,expense,transport,30000,교통카드 충전,
+2026-10-12,expense,shopping,42000,운동화,
+2026-10-20,income,salary,250000,편의점 아르바이트,part-time
+2026-10-25,expense,food,23000,친구랑 저녁,"meal,friends"
+2026-11-01,income,allowance,300000,11월 용돈,
+2026-11-02,expense,food,7000,학식,meal
+2026-11-04,expense,transport,30000,교통카드 충전,
+2026-11-08,expense,shopping,59000,겨울 니트,
+2026-11-10,expense,food,12500,"카페, 디저트",cafe
+2026-11-15,income,salary,280000,편의점 아르바이트,part-time
+2026-11-18,expense,etc,15000,동아리 회비,club
+2026-11-21,expense,food,31000,생일 모임,"meal,friends"
+2026-11-27,expense,shopping,25000,책,study
